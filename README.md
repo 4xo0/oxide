@@ -1,8 +1,8 @@
 # Oxide
 
-Fast, zero-allocation x64 method hooking library for .NET 10.
+High-performance, zero-overhead, x64 method hooking framework for .NET 10.
 
-Supports managed prefixes, postfixes, finalizers, nested detours, native DLL export hooks, and a Roslyn source generator for compile-time validation. Uses W^X ±2GB executable slabs with 5-byte `E9` near-jump relays and atomic handler swaps.
+Features managed prefix hooks, postfix hooks, finalizer hooks, nested detours, native DLL export hooks, and Roslyn source generator for compile-time verification. Implemented with W^X ±2GB executable slab relayed `E9` near-jumps and atomic handler switches.
 
 ## Benchmark (.NET 10.0.16, x64)
 
@@ -11,7 +11,6 @@ Supports managed prefixes, postfixes, finalizers, nested detours, native DLL exp
 | Direct call | 1.34 | 747,317,131 | 0 B |
 | Oxide raw detour (`calli`) | 4.93 | 202,792,041 | 0 B |
 | Oxide prefix + postfix | 13.36 | 74,854,333 | 0 B |
-| Lib.Harmony 2.3.6 | *unsupported (`PlatformNotSupportedException`)* | — | — |
 
 ## Usage
 
